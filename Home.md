@@ -1,1 +1,2 @@
-Welcome to the mkj-project-no1 wiki!
+* <a href="https://github.com/MKJ-P1/mkj-project-no1/wiki/%EC%9E%91%EC%97%85%EC%9D%98-%ED%9D%90%EB%A6%84">작업의 흐름</a>
+* <a href="https://github.com/MKJ-P1/mkj-project-no1/wiki/%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%A1%9C%EC%BB%AC-%EC%84%B8%ED%8C%85">파이어베이스 로컬 세팅</a>
